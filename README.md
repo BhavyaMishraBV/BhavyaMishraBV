@@ -14,7 +14,7 @@
 
 | System / Research | Domain | Overview |
 | :--- | :--- | :--- |
-| **[MediChat](https://bhavyamishra.dev/medichat/)** | Applied ML & NLP | Conversational healthcare assistant for structured medical retrieval |
-| **[Pion Research](https://bhavyamishra.dev/pion-research/)** | Scientific Computing | High-speed modeling and simulation in particle physics |
-| **[Honors Thesis](https://bhavyamishra.dev/honors-thesis/)** | Independent Research | Quantitative analysis, modeling, and system evaluation |
+| **[MediChat](https://bhavyamishra.dev/projects/medichat-chatbot.html)** | Applied ML & NLP | Conversational healthcare assistant for structured medical retrieval |
+| **[Pion Research](https://bhavyamishra.dev/pion-research.html/)** | Scientific Computing | High-speed modeling and simulation in particle physics |
+| **[Honors Thesis](https://bhavyamishra.dev/honors-thesis.html/)** | Independent Research | Quantitative analysis, modeling, and system evaluation |
 | **[AI Projects](https://bhavyamishra.dev/aiprojects/)** | Machine Learning | Curated index of ML systems, benchmarks, and experiments |
