@@ -4,8 +4,6 @@
 
 *I build and evaluate machine learning systems, and I make scientific simulations fast.*
 
-[bhavyamishra.dev](https://bhavyamishra.dev) · [Projects](https://bhavyamishra.dev/aiprojects/) · [Pion Research](https://bhavyamishra.dev/pion-research/) · [Honors Thesis](https://bhavyamishra.dev/honors-thesis/)
-
 </div>
 
 ---
